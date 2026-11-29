@@ -10,10 +10,10 @@ console.log(add(7, 8));
 const mango = function (a, b) {
     return a + b;
 };
-console.log("mango :$", mango(4, 6));
-console.log("mango :$", mango(4, 55));
-console.log("mango :$", mango(71, 99));
-console.log("mango :$", mango(4, 60));
+console.log("mango :$", add(4, 6));
+console.log("mango :$", add(4, 55));
+console.log("mango :$", add(71, 99));
+console.log("mango :$", add(4, 60));
 
 
 
@@ -24,7 +24,7 @@ const price = (a, b) => {
 };
 console.log(price(3, 9));
 console.log(price(70, 90));
-console.log(price(200, 300));
+console.log(pr(200, 300));
 
 
 
