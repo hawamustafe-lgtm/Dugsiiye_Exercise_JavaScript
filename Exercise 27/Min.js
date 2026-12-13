@@ -1,19 +1,25 @@
-function fetchUserData(){
-
-    return new Promise ((resolve, reject) => {
-
+function fetchDataWithPromise() {
+    return new Promise((resolve, reject) => {
         setTimeout(() => {
-
             const success = true;
-        if (success) {
-            resolve({ id : 1, name: "john smith"})
-        }else{
-            reject("failed to fetch user data")
-            
-        } 
-        },3000);
-        
-    })
+            if (success) {
+                resolve("Data fetched successfully!");
+            } else {
+                reject("Failed to fetch data.");
+            }
+        }, 2000);
+    });
 }
- fetchUserData()
- .then((data)  => console.log("user data", data));
+
+
+    
+   async function fetchDataAsync() {
+    try {
+        const message = await fetchDataWithPromise();
+        console.log(message);
+    } catch (error) {
+        console.error(error);
+    }
+}
+
+fetchDataAsync();
