@@ -1,0 +1,19 @@
+
+{
+    "id": 1,
+    "name": "Alice",
+    "age": 25,
+    "city": "London",
+    "orders": [
+        {
+            "id": 1,
+            "product": "Laptop",
+            "quantity": 1
+        },
+        {
+            "id": 2,
+            "product": "Mouse",
+            "quantity": 2
+        }
+    ]
+}
