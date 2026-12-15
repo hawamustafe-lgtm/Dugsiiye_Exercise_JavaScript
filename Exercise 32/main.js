@@ -8,18 +8,19 @@
 
 
 // Select one element using querySelector
-const heading = document.querySelector("#heading");
+// const heading = document.querySelector("#heading");
 
-console.log("Heading:", heading);
+// console.log("Heading:", heading);
 
-// Select all elements using querySelectorAll
-const paragraphs = document.querySelectorAll(".description");
+// // Select all elements using querySelectorAll
+// const paragraphs = document.querySelectorAll(".description");
 
-console.log("Paragraphs:", paragraphs);
+// console.log("Paragraphs:", paragraphs);
 
-// Select button
-const button = document.querySelector("#myButton");
+// // Select button
+// const button = document.querySelector("#myButton");
 
-console.log("Button:", button);
+// console.log("Button:", button);
 
     
+
